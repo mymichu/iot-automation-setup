@@ -1,6 +1,6 @@
 VERSION 0.7
 
-FROM alpine:3.23
+FROM alpine:3.25
 
 all:
     BUILD +buildarm 
